@@ -66,7 +66,7 @@ dependencies {
     compileOnly("org.omegat:omegat:${omegat.version.get()}")
 
     // Uber JAR
-    val jacksonCoreVersion = "2.23.0"
+    val jacksonCoreVersion = "2.23.1"
     val jacksonDatabindVersion = "2.23.0"
     val jacksonAnnotationsVersion = "2.23"
     implementation("com.fasterxml.jackson.core:jackson-databind:$jacksonDatabindVersion")
